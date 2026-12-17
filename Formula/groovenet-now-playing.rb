@@ -3,8 +3,8 @@ class GroovenetNowPlaying < Formula
   homepage "https://github.com/Public-Vinyl-Radio/groovenet"
   # The groovenet release workflow rewrites the url and sha256 lines here and in
   # the resource after each player release; keep one of each per block.
-  url "https://registry.npmjs.org/@groovenet/player/-/player-0.2.5.tgz"
-  sha256 "b12da0f3fe04a14a27dbe2912973d9d60fc5131d6659d621ac9ebb9c63b2e8ea"
+  url "https://registry.npmjs.org/@groovenet/player/-/player-0.2.6.tgz"
+  sha256 "b56bd39ff9bc25166fe41f6edc57f2a743691a563e8746bf9cb31db454a34a4c"
   license "MIT"
 
   depends_on macos: :ventura
@@ -13,8 +13,8 @@ class GroovenetNowPlaying < Formula
   # The prebuilt, ad-hoc signed helper app from the same player release, so
   # installing needs no Xcode.
   resource "app" do
-    url "https://github.com/Public-Vinyl-Radio/groovenet/releases/download/groovenet-player-v0.2.5/groovenet-now-playing-0.2.5-macos-universal.zip"
-    sha256 "0b329d517c44113cc52c6e81f4ec1d9dd8686e8e3555a05225879f25d4e1a47d"
+    url "https://github.com/Public-Vinyl-Radio/groovenet/releases/download/groovenet-player-v0.2.6/groovenet-now-playing-0.2.6-macos-universal.zip"
+    sha256 "70dbf27eb52610731b3a38b98a16f289e7cc3f655346b909b644ae5cb69c785d"
   end
 
   APP = "Groovenet Now Playing.app".freeze
